@@ -67,7 +67,7 @@ Signups use Kit's v4 API (`Services/NewsletterClient.cs`): each one creates the 
 
 ## Deployment
 
-The site runs on [Fly.io](https://fly.io) from the `Dockerfile`, with the settings in `fly.toml` (one always-on 512 MB machine). Every push to `main` deploys through `.github/workflows/fly-deploy.yml`.
+The site ran on [Fly.io](https://fly.io) from the `Dockerfile`, with the settings in `fly.toml` (one always-on 512 MB machine). The Fly app and its deploy workflow have been removed; the steps below are kept for reference.
 
 First time:
 
