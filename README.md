@@ -1,13 +1,15 @@
 # enabledevmode.com
 
+> **Retired.** This project is no longer maintained and the site is offline. The repository is kept read-only for reference.
+
 Source for [enabledevmode.com](https://enabledevmode.com), the website for the [Enable Dev Mode](https://www.youtube.com/@enabledevmode) YouTube channel. **Learn. Build. Ship.**
 
-For now the site is the home of **The Blazor Roundup**, an email every other Thursday on what shipped in Blazor and .NET and what to do about it. The home page sells it, and every sent issue is published at `/roundup/<number>`. Project pages are built and go live once the first project video is out (see [Adding a project](#adding-a-project)).
+The site was the home of **The Blazor Roundup**, an email every other Thursday on what shipped in Blazor and .NET. Six issues were sent, and all of them are kept in `Content/roundup/`. Project pages were built but never went live.
 
 ## Stack
 
 - Blazor Web App on .NET 10, rendered with static server-side rendering (no WebAssembly, no SignalR connection)
-- [IzzyBlazor](https://github.com/enabledevmode/izzyblazor) for every component, layout and theme. The site doubles as a working example of the library.
+- IzzyBlazor for every component, layout and theme
 - Fonts: Sora and JetBrains Mono
 
 ## Run it locally
@@ -80,4 +82,4 @@ fly tokens create deploy                     # save as the FLY_API_TOKEN reposit
 
 ## Contributing
 
-Found a typo or a broken link? Issues and pull requests are welcome. Code for each project lives in its own repo in the [enabledevmode](https://github.com/enabledevmode) organization.
+This repository is archived and no longer accepts issues or pull requests.
